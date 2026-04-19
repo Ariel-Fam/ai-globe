@@ -104,6 +104,46 @@ export const sources: Source[] = [
     date: "2025",
     description: "Cross-industry AI adoption data showing 77% of manufacturers and 57% of education institutions adopting AI.",
   },
+  {
+    id: "openai-chatgpt-pricing",
+    name: "ChatGPT Plans",
+    publisher: "OpenAI",
+    url: "https://openai.com/ChatGPT/pricing",
+    date: "April 2026",
+    description: "Official ChatGPT pricing page listing consumer tiers from Plus through Pro.",
+  },
+  {
+    id: "anthropic-pricing",
+    name: "Claude Plans & Pricing",
+    publisher: "Anthropic",
+    url: "https://claude.com/pricing",
+    date: "April 2026",
+    description: "Official Claude pricing page covering Pro and Max subscription tiers for individual users.",
+  },
+  {
+    id: "google-ai-pro-pricing",
+    name: "Google AI Pro & Ultra",
+    publisher: "Google",
+    url: "https://gemini.google/al/subscriptions/?hl=en",
+    date: "April 2026",
+    description: "Official Google AI subscription page listing consumer plan pricing and included Gemini access.",
+  },
+  {
+    id: "nvidia-rtx-5090-launch",
+    name: "GeForce RTX 5090 and RTX 5080 Out Now",
+    publisher: "NVIDIA",
+    url: "https://www.nvidia.com/en-us/geforce/news/rtx-5090-5080-out-now/",
+    date: "January 2025",
+    description: "Official launch coverage for the RTX 5090, including flagship positioning and launch MSRP context.",
+  },
+  {
+    id: "apple-mac-studio-pricing",
+    name: "Buy Mac Studio",
+    publisher: "Apple",
+    url: "https://www.apple.com/shop/buy-mac/mac-studio",
+    date: "April 2026",
+    description: "Official Mac Studio configurator showing current workstation pricing and upgrade paths.",
+  },
 ];
 
 // Country-level AI adoption data grounded in enterprise readiness scores

@@ -583,11 +583,11 @@ export default function Home() {
                 Explore AI Trends
               </Link>
               <Link
-                href="/impacts"
+                href="/adoption"
                 className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl border border-white/10 text-white hover:bg-white/5 transition-all"
                 style={{ fontFamily: "'Space Grotesk', sans-serif" }}
               >
-                View Impacts
+                View Adoption Barriers
               </Link>
             </div>
           </motion.div>

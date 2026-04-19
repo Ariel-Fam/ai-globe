@@ -46,6 +46,7 @@ export function Footer() {
                 { label: "Global Regions", path: "/regions" },
                 { label: "AI Trends", path: "/trends" },
                 { label: "Economic Impacts", path: "/impacts" },
+                { label: "Adoption Barriers", path: "/adoption" },
                 { label: "Research Hub", path: "/research" },
               ].map((link) => (
                 <li key={link.path}>
