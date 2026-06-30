@@ -9,39 +9,39 @@ import { regionData } from "@/lib/aiData";
 import { SourcesCitation } from "@/components/SourcesCitation";
 
 // Regional data grounded in research
-// Sources: Stanford AI Index 2025, McKinsey State of AI 2025, Microsoft AI Diffusion H2 2025
+// Sources: Stanford AI Index 2026, McKinsey State of AI 2025, Microsoft AI Diffusion Q1 2026
 const regions = [
   {
     name: "East Asia & Pacific",
     color: "#ff006e",
     countries: ["China", "Japan", "South Korea", "Singapore", "Australia"],
-    avgAdoption: 61,
-    description: "China dominates global AI patents with 25,177 filings — over 70% of global applications (WIPO 2025). Singapore leads population-level AI usage at 60.9% (Microsoft).",
-    highlights: ["25,177 AI patents filed by China (WIPO)", "Singapore: 60.9% population AI usage (#2 globally)", "South Korea surged 7 spots to #18 in H2 2025"],
+    avgAdoption: 63,
+    description: "Singapore ranks #2 globally with 63.4% working-age AI usage, while South Korea and Japan posted some of the fastest Q1 2026 usage gains as Asian-language support improved (Microsoft).",
+    highlights: ["Singapore: 63.4% population AI usage (#2 globally)", "South Korea: 37.1% usage after rapid Q1 2026 growth", "China remains second globally in private AI investment (Stanford 2026)"],
   },
   {
     name: "North America",
     color: "#00e5ff",
     countries: ["United States", "Canada", "Mexico"],
     avgAdoption: 60,
-    description: "The US dominates AI private investment at $109.1B in 2024 — nearly 12x China's $9.3B (Stanford AI Index). Yet ranks only #24 globally in population AI usage at 28.3% (Microsoft).",
-    highlights: ["$109.1B US AI investment in 2024 (Stanford)", "US ranks #24 in population AI usage (Microsoft)", "GenAI investment exceeds China + EU combined by $25.4B"],
+    description: "The US dominates private AI investment at $285.9B in 2025 — more than 23x China's $12.4B (Stanford AI Index 2026). Yet it ranks #21 globally in population AI usage at 31.3% (Microsoft).",
+    highlights: ["$285.9B US private AI investment in 2025 (Stanford)", "US ranks #21 in population AI usage (Microsoft Q1 2026)", "Canada reaches 37.3% working-age AI usage"],
   },
   {
     name: "Western Europe",
     color: "#7b2fff",
     countries: ["United Kingdom", "Germany", "France", "Switzerland", "Sweden"],
     avgAdoption: 50,
-    description: "Home to the world's first comprehensive AI law — the EU AI Act (2024). The UK attracted $4.5B in AI private investment, third globally (Stanford AI Index).",
-    highlights: ["EU AI Act: world's first comprehensive AI law", "UK: $4.5B AI investment, #3 globally (Stanford)", "Germany: 436 AI patents filed (WIPO)"],
+    description: "Europe now accounts for many of the world's highest AI-usage economies, with France, Spain, the UK, the Netherlands, Switzerland, and Sweden all above 36% working-age usage (Microsoft Q1 2026).",
+    highlights: ["EU AI Act: world's first comprehensive AI law", "France: 47.8% working-age AI usage", "UK and Netherlands both exceed 42% AI usage"],
   },
   {
     name: "Middle East",
     color: "#f72585",
     countries: ["UAE", "Saudi Arabia"],
-    avgAdoption: 55,
-    description: "The UAE leads the world with 64% of its working-age population using AI tools (Microsoft). Saudi Vision 2030 is driving massive sovereign AI investment.",
-    highlights: ["UAE: 64% population AI usage, #1 globally (Microsoft)", "World's first AI Minister (UAE, 2017)", "Saudi Arabia: sovereign AI funds for energy & smart cities"],
+    avgAdoption: 60,
+    description: "The UAE leads the world with 70.1% of its working-age population using AI tools (Microsoft Q1 2026). Saudi Vision 2030 is driving sovereign AI investment in energy, cities, and government services.",
+    highlights: ["UAE: 70.1% population AI usage, #1 globally", "Qatar: 41.8% usage, #10 globally", "Saudi Arabia: sovereign AI funds for energy & smart cities"],
   },
   {
     name: "South & Southeast Asia",
@@ -49,7 +49,7 @@ const regions = [
     countries: ["India", "Indonesia", "Malaysia", "Thailand", "Vietnam"],
     avgAdoption: 34,
     description: "India quadrupled AI patent filings over five years (WIPO). Mobile-first AI solutions are leapfrogging traditional infrastructure, especially in fintech.",
-    highlights: ["India quadrupled AI patent filings in 5 years (WIPO)", "14.1% population AI usage in Global South (Microsoft)", "Mobile-first AI drives fintech inclusion"],
+    highlights: ["India remains a major AI talent and services market", "Global South usage reached 15.4% in Q1 2026 (Microsoft)", "Mobile-first AI drives fintech inclusion"],
   },
   {
     name: "Latin America",
@@ -70,29 +70,23 @@ const regions = [
 ];
 
 // Population-level AI usage (% of working-age population using generative AI tools)
-// Source: Microsoft AI Economy Institute — Global AI Adoption in 2025 (H2 2025 data)
-// Exact figures from the published AI Diffusion Data Source table
+// Source: Microsoft AI Economy Institute — Global AI Diffusion Q1 2026
+// Exact figures shown where published in Microsoft/Visual Capitalist summaries
 const populationUsageData = [
-  { country: "UAE", usage: 64.0, change: 4.5, rank: 1 },
-  { country: "Singapore", usage: 60.9, change: 2.3, rank: 2 },
-  { country: "Norway", usage: 46.4, change: 1.1, rank: 3 },
-  { country: "Ireland", usage: 44.6, change: 2.9, rank: 4 },
-  { country: "France", usage: 44.0, change: 3.1, rank: 5 },
-  { country: "Spain", usage: 41.8, change: 2.1, rank: 6 },
-  { country: "New Zealand", usage: 40.5, change: 2.9, rank: 7 },
-  { country: "Netherlands", usage: 38.9, change: 2.6, rank: 8 },
-  { country: "United Kingdom", usage: 38.9, change: 2.5, rank: 9 },
-  { country: "Australia", usage: 36.9, change: 2.4, rank: 11 },
-  { country: "Canada", usage: 35.0, change: 1.5, rank: 14 },
-  { country: "South Korea", usage: 30.7, change: 4.8, rank: 18 },
-  { country: "United States", usage: 28.3, change: 2.1, rank: 24 },
-  { country: "Japan", usage: 19.1, change: 2.4, rank: 52 },
-  { country: "Brazil", usage: 17.1, change: 1.5, rank: 58 },
-  { country: "China", usage: 16.3, change: 0.9, rank: 61 },
-  { country: "India", usage: 15.7, change: 1.4, rank: 63 },
-  { country: "Nigeria", usage: 9.3, change: 0.6, rank: 96 },
-  { country: "Kenya", usage: 8.1, change: 0.3, rank: 108 },
-  { country: "Bangladesh", usage: 7.1, change: 0.6, rank: 119 },
+  { country: "UAE", usage: 70.1, change: 10.7, rank: 1 },
+  { country: "Singapore", usage: 63.4, change: 4.8, rank: 2 },
+  { country: "Norway", usage: 48.6, change: 3.3, rank: 3 },
+  { country: "Ireland", usage: 48.4, change: 6.7, rank: 4 },
+  { country: "France", usage: 47.8, change: 6.9, rank: 5 },
+  { country: "Spain", usage: 44.2, change: 4.5, rank: 6 },
+  { country: "New Zealand", usage: 43.0, change: 5.4, rank: 7 },
+  { country: "United Kingdom", usage: 42.2, change: 5.8, rank: 8 },
+  { country: "Netherlands", usage: 42.1, change: 5.8, rank: 9 },
+  { country: "Qatar", usage: 41.8, change: 6.1, rank: 10 },
+  { country: "Australia", usage: 39.5, change: 5.0, rank: 11 },
+  { country: "Canada", usage: 37.3, change: 3.8, rank: 15 },
+  { country: "South Korea", usage: 37.1, change: 11.2, rank: 16 },
+  { country: "United States", usage: 31.3, change: 5.0, rank: 21 },
 ];
 
 function getPopUsageColor(usage: number): string {
@@ -123,7 +117,7 @@ export default function RegionsPage() {
 
   return (
     <div className="bg-[#020818] min-h-screen text-white pt-16">
-      <div className="bg-gradient-to-b from-[#040d1f] to-[#020818] border-b border-white/5 py-16">
+      <div className="bg-linear-to-b from-[#040d1f] to-[#020818] border-b border-white/5 py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -264,7 +258,7 @@ export default function RegionsPage() {
                   key={highlight}
                   className="flex items-center gap-2 p-3 rounded-xl bg-white/5 border border-white/5"
                 >
-                  <ChevronRight className="w-3.5 h-3.5 flex-shrink-0" style={{ color: selected.color }} />
+                  <ChevronRight className="w-3.5 h-3.5 shrink-0" style={{ color: selected.color }} />
                   <span
                     className="text-slate-300"
                     style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.8rem" }}
@@ -297,13 +291,13 @@ export default function RegionsPage() {
             style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.85rem", lineHeight: "1.6" }}
           >
             Percentage of working-age population using generative AI tools in everyday life.
-            Globally, roughly 1 in 6 people (16.3%) use gen AI — with a stark divide between
-            the Global North (24.7%) and Global South (14.1%).
+            Globally, 17.8% of the working-age population now uses gen AI — with a widening
+            divide between the Global North (27.5%) and Global South (15.4%).
           </p>
 
           <div className="mb-8 rounded-xl overflow-hidden border border-white/10">
             <a
-              href="https://www.microsoft.com/en-us/corporate-responsibility/topics/ai-economy-institute/reports/global-ai-adoption-2025/"
+              href="https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026/"
               target="_blank"
               rel="noopener noreferrer"
               className="block group"
@@ -311,7 +305,7 @@ export default function RegionsPage() {
               <div className="bg-white p-3">
                 <Image
                   src="/aidifusion.webp"
-                  alt="AI Diffusion by Economy H2 2025 — World map showing AI user share by country (Microsoft AI Economy Institute)"
+                  alt="AI Diffusion by Economy Q1 2026 — World map showing AI user share by country (Microsoft AI Economy Institute)"
                   width={1200}
                   height={600}
                   className="w-full h-auto group-hover:opacity-90 transition-opacity"
@@ -322,13 +316,13 @@ export default function RegionsPage() {
                   className="text-white"
                   style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "0.75rem" }}
                 >
-                  AI Diffusion by Economy, H2 2025
+                  AI Diffusion by Economy, Q1 2026
                 </p>
                 <p
                   className="text-slate-400"
                   style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.65rem" }}
                 >
-                  Source: Microsoft AI Economy Institute — Global AI Adoption in 2025. Click to view the full report.
+                  Source: Microsoft AI Economy Institute — Global AI Diffusion Q1 2026. Click to view the latest report.
                 </p>
               </div>
             </a>
@@ -395,9 +389,9 @@ export default function RegionsPage() {
           <div className="mt-5 flex flex-wrap items-center gap-4 pt-4 border-t border-white/5">
             <div className="flex flex-wrap items-center gap-4">
               {[
-                { label: "Global North avg", value: "24.7%", color: "#4361ee" },
-                { label: "Global South avg", value: "14.1%", color: "#fb5607" },
-                { label: "Global avg", value: "16.3%", color: "#64748b" },
+                { label: "Global North avg", value: "27.5%", color: "#4361ee" },
+                { label: "Global South avg", value: "15.4%", color: "#fb5607" },
+                { label: "Global avg", value: "17.8%", color: "#64748b" },
               ].map((stat) => (
                 <div key={stat.label} className="flex items-center gap-2">
                   <div className="w-2 h-2 rounded-full" style={{ backgroundColor: stat.color }} />
@@ -416,13 +410,13 @@ export default function RegionsPage() {
               ))}
             </div>
             <a
-              href="https://www.microsoft.com/en-us/corporate-responsibility/topics/ai-economy-institute/reports/global-ai-adoption-2025/"
+              href="https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-cyan-400/60 hover:text-cyan-400 transition-colors"
               style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.65rem" }}
             >
-              Source: Microsoft AI Economy Institute, H2 2025 →
+              Source: Microsoft AI Economy Institute, Q1 2026 →
             </a>
           </div>
         </motion.div>

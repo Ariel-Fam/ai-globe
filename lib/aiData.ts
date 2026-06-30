@@ -10,19 +10,19 @@ export interface Source {
 export const sources: Source[] = [
   {
     id: "stanford-ai-index-2025",
-    name: "AI Index Report 2025",
+    name: "AI Index Report 2026",
     publisher: "Stanford HAI",
-    url: "https://hai.stanford.edu/ai-index/2025-ai-index-report",
-    date: "April 2025",
-    description: "Annual report tracking AI trends across research, economy, policy, and public perception.",
+    url: "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    date: "April 2026",
+    description: "Annual report tracking AI trends across research, economy, policy, public perception, and 2025 investment data.",
   },
   {
     id: "microsoft-ai-diffusion-2025",
-    name: "Global AI Adoption in 2025",
+    name: "The State of Global AI Diffusion in 2026",
     publisher: "Microsoft AI Economy Institute",
-    url: "https://www.microsoft.com/en-us/corporate-responsibility/topics/AI-Economy-Institute/reports/Global-AI-Adoption-2025/",
-    date: "January 2026",
-    description: "Comprehensive study of AI tool usage across 140+ countries measuring population-level adoption.",
+    url: "https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026/",
+    date: "May 2026",
+    description: "Q1 2026 report measuring generative AI usage across working-age populations and the Global North/South diffusion gap.",
   },
   {
     id: "mckinsey-state-of-ai-2025",
@@ -66,11 +66,11 @@ export const sources: Source[] = [
   },
   {
     id: "idc-ai-spending-2026",
-    name: "Worldwide AI Spending Guide",
+    name: "Worldwide Artificial Intelligence IT Spending Forecast, 2025-2029",
     publisher: "IDC",
-    url: "https://www.idc.com/getdoc.jsp?containerId=prUS52691726",
-    date: "March 2026",
-    description: "AI spending forecast: $301B in 2026, growing 35.2% YoY, projected $632B by 2028.",
+    url: "https://my.idc.com/getdoc.jsp?containerId=prUS53765225",
+    date: "August 2025",
+    description: "IDC forecast projecting AI IT spending to grow 31.9% annually and reach $1.3T by 2029.",
   },
   {
     id: "linkedin-ai-jobs-2026",
@@ -103,6 +103,14 @@ export const sources: Source[] = [
     url: "https://gptzero.me/news/ai-adoption-by-industry",
     date: "2025",
     description: "Cross-industry AI adoption data showing 77% of manufacturers and 57% of education institutions adopting AI.",
+  },
+  {
+    id: "worklytics-ai-benchmarks-2025",
+    name: "2025 AI Adoption Benchmarks by Industry",
+    publisher: "Worklytics",
+    url: "https://www.worklytics.co/resources/2025-ai-adoption-benchmarks-by-industry-how-to-beat-average",
+    date: "2025",
+    description: "Employee AI usage benchmarks by industry, including technology, financial services, healthcare, and manufacturing.",
   },
   {
     id: "openai-chatgpt-pricing",
@@ -144,14 +152,69 @@ export const sources: Source[] = [
     date: "April 2026",
     description: "Official Mac Studio configurator showing current workstation pricing and upgrade paths.",
   },
+  {
+    id: "artificial-analysis-leaderboard-2026",
+    name: "LLM Leaderboard",
+    publisher: "Artificial Analysis",
+    url: "https://artificialanalysis.ai/leaderboards/models",
+    date: "June 2026",
+    description: "Public leaderboard comparing frontier and open-weight models across intelligence, speed, price, and context.",
+  },
+  {
+    id: "artificial-analysis-index-2026",
+    name: "Artificial Analysis Intelligence Index v4.1",
+    publisher: "Artificial Analysis",
+    url: "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v4-1",
+    date: "June 2026",
+    description: "Independent review of frontier model performance with emphasis on agentic workloads and cost per task.",
+  },
+  {
+    id: "lmarena-leaderboard-2026",
+    name: "LMArena Leaderboard",
+    publisher: "LMArena",
+    url: "https://lmarena.ai/leaderboard",
+    date: "June 2026",
+    description: "Crowdsourced human-preference arena for comparing conversational model quality across providers.",
+  },
+  {
+    id: "swe-bench-leaderboard",
+    name: "SWE-bench Leaderboards",
+    publisher: "SWE-bench",
+    url: "https://www.swebench.com/",
+    date: "2026",
+    description: "Public software engineering benchmark tracking model and agent performance on real GitHub issues.",
+  },
+  {
+    id: "huggingface-open-llm-leaderboard",
+    name: "Open LLM Leaderboard",
+    publisher: "Hugging Face",
+    url: "https://huggingface.co/open-llm-leaderboard",
+    date: "2026",
+    description: "Open-weight model evaluation hub tracking Llama, Qwen, DeepSeek, Mistral, Gemma, and related model families.",
+  },
+  {
+    id: "huggingface-open-source-llms-2026",
+    name: "Best Open-Source LLM Models in 2026",
+    publisher: "Hugging Face",
+    url: "https://huggingface.co/blog/daya-shankar/open-source-llms",
+    date: "2026",
+    description: "Public review of open-source and open-weight models for coding, local deployment, agentic workflows, and licensing.",
+  },
+  {
+    id: "csis-frontier-model-access-2026",
+    name: "The Department of Commerce Restricted Access to Anthropic's Latest Models",
+    publisher: "CSIS",
+    url: "https://www.csis.org/analysis/department-commerce-restricted-access-anthropics-latest-models-what-comes-next",
+    date: "June 2026",
+    description: "Analysis of frontier model access restrictions and the operational risks of depending on any single model provider.",
+  },
 ];
 
-// Country-level AI adoption data grounded in enterprise readiness scores
-// Sources: Aiconomy.io AI Readiness Rankings 2026, Microsoft AI Diffusion H2 2025,
-// Stanford AI Index 2025, McKinsey State of AI 2025
+// Country-level AI adoption data grounded in enterprise readiness and population diffusion scores
+// Sources: Microsoft AI Diffusion Q1 2026, Stanford AI Index 2026, McKinsey State of AI 2025
 export const regionData: Record<string, { name: string; adoption: number; topIndustry: string; description: string; color: string }> = {
   // North America
-  "840": { name: "United States", adoption: 72, topIndustry: "Technology & Finance", description: "Dominates global AI private investment with $109.1B in 2024 (Stanford AI Index). 28.3% of the working-age population uses AI tools, but ranks only #24 globally in population usage (Microsoft).", color: "#00e5ff" },
+  "840": { name: "United States", adoption: 72, topIndustry: "Technology & Finance", description: "Dominates global AI private investment with $285.9B in 2025 (Stanford AI Index 2026). 31.3% of the working-age population uses AI tools, ranking #21 globally in Q1 2026 (Microsoft).", color: "#00e5ff" },
   "124": { name: "Canada", adoption: 55, topIndustry: "Healthcare & Finance", description: "Canada's AI ecosystem centered in Toronto and Montreal contributed to $4.1B in AI investment. Strong focus on responsible AI through the CIFAR Pan-Canadian AI Strategy.", color: "#00b4d8" },
   "484": { name: "Mexico", adoption: 32, topIndustry: "Manufacturing", description: "Mexico is adopting AI in automotive manufacturing and agriculture, with adoption accelerating through government digitization initiatives and nearshoring trends.", color: "#0077b6" },
 
@@ -161,7 +224,7 @@ export const regionData: Record<string, { name: string; adoption: number; topInd
   "152": { name: "Chile", adoption: 34, topIndustry: "Mining & Energy", description: "Chile applies AI in mining optimization and renewable energy management, with the national AI policy driving public sector adoption.", color: "#03045e" },
 
   // Europe
-  "826": { name: "United Kingdom", adoption: 58, topIndustry: "Finance & Healthcare", description: "The UK attracted $4.5B in AI private investment in 2024 (Stanford AI Index), third globally. London is a leading hub for fintech AI and health-tech.", color: "#7b2fff" },
+  "826": { name: "United Kingdom", adoption: 58, topIndustry: "Finance & Healthcare", description: "The UK remains one of Europe's strongest AI hubs, with 42.2% working-age AI usage in Q1 2026 (Microsoft). London continues to lead in fintech AI and health-tech.", color: "#7b2fff" },
   "276": { name: "Germany", adoption: 50, topIndustry: "Manufacturing & Automotive", description: "Germany leads in industrial AI and Industry 4.0 applications. 77% of German manufacturers have adopted AI in some form (GPTZero). Filed 436 AI patents.", color: "#9b5de5" },
   "250": { name: "France", adoption: 48, topIndustry: "Retail & Healthcare", description: "France invested €2.2B in its national AI strategy. Home to Mistral AI and a growing LLM ecosystem. Filed 142 AI patents in 2024 (WIPO).", color: "#b07ef8" },
   "756": { name: "Switzerland", adoption: 54, topIndustry: "Finance & Pharma", description: "Switzerland's pharmaceutical and banking sectors drive AI adoption, supported by ETH Zurich's world-class AI research programs.", color: "#8338ec" },
@@ -172,13 +235,13 @@ export const regionData: Record<string, { name: string; adoption: number; topInd
   "616": { name: "Poland", adoption: 33, topIndustry: "Manufacturing & IT", description: "Poland is an emerging AI hub in Central Europe with a strong IT outsourcing sector and growing investment in AI startups.", color: "#4361ee" },
 
   // Asia
-  "156": { name: "China", adoption: 65, topIndustry: "Technology & Manufacturing", description: "China filed 25,177 AI patents in 2024 (WIPO), more than 70% of global AI patent applications. $9.3B in private AI investment, second only to the US (Stanford).", color: "#ff006e" },
-  "392": { name: "Japan", adoption: 45, topIndustry: "Robotics & Healthcare", description: "Japan leads in AI-assisted manufacturing and elderly care robotics. Filed 4,811 AI patents in 2024 (WIPO). Population AI usage growing after improved language model support.", color: "#fb5607" },
-  "410": { name: "South Korea", adoption: 52, topIndustry: "Electronics & Automotive", description: "South Korea surged from #25 to #18 in global population AI usage rankings in H2 2025, driven by government investment and improved Korean-language AI tools (Microsoft).", color: "#ff7900" },
-  "356": { name: "India", adoption: 38, topIndustry: "IT Services & Finance", description: "India quadrupled its AI patent filings over five years (WIPO). Home to a massive AI talent pool, with enterprise adoption accelerating in IT services and fintech.", color: "#ffaa00" },
-  "702": { name: "Singapore", adoption: 61, topIndustry: "Finance & Trade", description: "Singapore ranks #2 globally with 60.9% population AI usage (Microsoft). Leads in AI governance frameworks, including pioneering agentic AI regulations.", color: "#ff006e" },
+  "156": { name: "China", adoption: 65, topIndustry: "Technology & Manufacturing", description: "China remains second to the US in private AI investment at $12.4B in 2025, while public guidance funds likely understate total AI capital deployed (Stanford AI Index 2026).", color: "#ff006e" },
+  "392": { name: "Japan", adoption: 45, topIndustry: "Robotics & Healthcare", description: "Japan leads in AI-assisted manufacturing and elderly care robotics. Microsoft reports Japan among the fastest-growing AI diffusion markets in Q1 2026 as Asian-language model support improves.", color: "#fb5607" },
+  "410": { name: "South Korea", adoption: 52, topIndustry: "Electronics & Automotive", description: "South Korea reached 37.1% working-age AI usage in Q1 2026, one of the fastest adoption jumps globally as Korean-language AI tooling improved (Microsoft).", color: "#ff7900" },
+  "356": { name: "India", adoption: 38, topIndustry: "IT Services & Finance", description: "India remains a major AI talent and services market, with enterprise adoption accelerating in IT services, fintech, and public digital infrastructure.", color: "#ffaa00" },
+  "702": { name: "Singapore", adoption: 63, topIndustry: "Finance & Trade", description: "Singapore ranks #2 globally with 63.4% working-age AI usage in Q1 2026 (Microsoft). It also leads in practical AI governance and cross-border digital trade.", color: "#ff006e" },
   "682": { name: "Saudi Arabia", adoption: 46, topIndustry: "Energy & Government", description: "Vision 2030 drives massive AI investment. Saudi Arabia has launched dedicated AI centers and sovereign AI funds for energy and smart city applications.", color: "#f72585" },
-  "784": { name: "UAE", adoption: 64, topIndustry: "Government & Finance", description: "The UAE ranks #1 globally with 64% of its working-age population using AI tools (Microsoft). World's first AI minister, established 2017.", color: "#e63946" },
+  "784": { name: "UAE", adoption: 70, topIndustry: "Government & Finance", description: "The UAE ranks #1 globally with 70.1% of its working-age population using AI tools in Q1 2026 (Microsoft). World's first AI minister, established 2017.", color: "#e63946" },
   "643": { name: "Russia", adoption: 35, topIndustry: "Defense & Energy", description: "Russia prioritizes AI in defense and cybersecurity. DeepSeek and open-source AI models gained significant traction in 2025 (Microsoft AI Diffusion).", color: "#d62828" },
   "792": { name: "Turkey", adoption: 30, topIndustry: "Manufacturing & Finance", description: "Turkey is developing AI capabilities in manufacturing and financial services, with growing government digitization programs.", color: "#c1121f" },
 
@@ -201,15 +264,15 @@ export const regionData: Record<string, { name: string; adoption: number; topInd
 };
 
 // Global headline stats grounded in research
-// Sources: McKinsey (88% enterprise), Microsoft (16.7% population), Stanford ($252.3B investment),
-// IDC (35.2% growth), WEF (170M jobs created), IDC (36% CAGR)
+// Sources: McKinsey/Stanford (88% org adoption), Microsoft Q1 2026 (17.8% population),
+// Stanford AI Index 2026 ($581.7B corporate investment), IDC (31.9% AI IT spending CAGR), WEF (170M jobs created)
 export const globalStats = {
-  adoptionRate: 72,
-  totalInvestment: "$252B",
-  growthRate: "35%",
-  countriesLeading: 69,
+  adoptionRate: 88,
+  totalInvestment: "$582B",
+  growthRate: "130%",
+  countriesLeading: 26,
   jobsCreated: "170M",
-  yearlyGrowth: "36%",
+  yearlyGrowth: "31.9%",
 };
 
 // Industry AI deployment share based on enterprise production deployments
@@ -223,8 +286,8 @@ export const industryData = [
   { name: "Other", value: 10, color: "#48cae4" },
 ];
 
-// Enterprise AI adoption growth (%) by region, 2018-2024
-// Sources: McKinsey State of AI annual surveys 2018-2025, Stanford AI Index 2025
+// Enterprise AI adoption growth (%) by region, 2018-2025
+// Sources: McKinsey State of AI annual surveys, Stanford AI Index 2026
 export const growthTrendData = [
   { year: "2018", global: 20, asia: 25, northAmerica: 33, europe: 18, africa: 3 },
   { year: "2019", global: 30, asia: 37, northAmerica: 42, europe: 27, africa: 5 },
@@ -233,14 +296,15 @@ export const growthTrendData = [
   { year: "2022", global: 55, asia: 65, northAmerica: 63, europe: 48, africa: 14 },
   { year: "2023", global: 65, asia: 75, northAmerica: 72, europe: 55, africa: 18 },
   { year: "2024", global: 72, asia: 83, northAmerica: 78, europe: 62, africa: 24 },
+  { year: "2025", global: 88, asia: 88, northAmerica: 84, europe: 73, africa: 30 },
 ];
 
 // Regional adoption vs. investment index
-// Sources: Stanford AI Index 2025 (investment), McKinsey (adoption rates)
+// Sources: Stanford AI Index 2026 (investment), McKinsey/Stanford adoption surveys
 export const barChartData = [
-  { name: "East Asia", adoption: 83, investment: 92 },
-  { name: "North America", adoption: 78, investment: 100 },
-  { name: "Western Europe", adoption: 62, investment: 68 },
+  { name: "East Asia", adoption: 88, investment: 82 },
+  { name: "North America", adoption: 84, investment: 100 },
+  { name: "Western Europe", adoption: 73, investment: 70 },
   { name: "Middle East", adoption: 52, investment: 58 },
   { name: "SE Asia", adoption: 42, investment: 35 },
   { name: "Latin America", adoption: 35, investment: 24 },
@@ -248,37 +312,37 @@ export const barChartData = [
   { name: "Africa", adoption: 24, investment: 12 },
 ];
 
-// Global corporate AI investment ($B) — actual 2020-2024, projected 2025-2026
-// Sources: Stanford AI Index 2025 (actuals), IDC AI Spending Guide (projections)
+// Global AI investment/spending ($B) — corporate investment actuals and IDC forecast context
+// Sources: Stanford AI Index 2026 (2025 corporate investment), IDC AI IT Spending Forecast 2025-2029
 export const investmentData = [
   { year: "2020", value: 67 },
   { year: "2021", value: 94 },
   { year: "2022", value: 142 },
   { year: "2023", value: 200 },
-  { year: "2024", value: 252 },
-  { year: "2025", value: 223 },
-  { year: "2026", value: 301 },
+  { year: "2024", value: 253 },
+  { year: "2025", value: 582 },
+  { year: "2029", value: 1300 },
 ];
 
 export const researchArticles = [
   {
     id: "1",
-    title: "Global AI Adoption: 72% of Enterprises Now Deploy AI in Production",
-    subtitle: "From McKinsey and Deloitte surveys spanning 1,800+ organizations across 69 countries",
+    title: "Global AI Adoption: 88% of Organizations Now Use AI",
+    subtitle: "Stanford, McKinsey, Deloitte, and Microsoft show adoption is mainstream, but scaling remains uneven",
     category: "Global Report",
-    date: "March 2026",
+    date: "June 2026",
     readTime: "12 min read",
     image: "https://images.unsplash.com/photo-1674027444485-cec3da58eef4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlJTIwbmV1cmFsJTIwbmV0d29yayUyMGRpZ2l0YWwlMjBnbG9iZXxlbnwxfHx8fDE3NzU0NDI5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
     tags: ["Adoption", "Global", "Enterprise"],
-    overview: "Deloitte's 2026 State of AI survey confirms 72% of enterprises have at least one AI workload in production, while McKinsey finds 88% use AI in at least one business function. Corporate AI investment reached $252.3B in 2024, growing 26% year-over-year.",
+    overview: "The Stanford AI Index 2026 reports organizational AI adoption reached 88% in 2025, while generative AI is used in at least one business function at most organizations. Corporate AI investment surged to $581.7B in 2025, up roughly 130% year over year.",
     keyFindings: [
-      "88% of organizations report regular AI use in at least one business function (McKinsey 2025)",
-      "72% of enterprises have AI in production; 83% of firms with 5,000+ employees (Deloitte 2026)",
-      "65% of companies increased AI budgets in 2026 by a median of 22% (IDC/Deloitte)",
+      "88% of organizations report AI use in at least one business function (Stanford/McKinsey)",
+      "79% of organizations regularly use generative AI in at least one business function (Stanford AI Index 2026)",
+      "Global corporate AI investment reached $581.7B in 2025, up 129.9% year over year (Stanford)",
       "Only 25% have moved 40%+ of AI pilots to production, but 54% expect to within 6 months (Deloitte)",
     ],
-    regionalInsights: "The US dominates AI private investment at $109.1B in 2024, nearly 12x China's $9.3B (Stanford AI Index). However, in population-level usage, the UAE leads at 64% followed by Singapore at 60.9%, while the US ranks only #24 at 28.3% (Microsoft AI Economy Institute).",
-    applications: "Top enterprise AI deployments are in customer service (56%), IT operations (51%), and marketing (48%). The Global North leads with 24.7% population AI usage vs. 14.1% in the Global South — a digital divide growing nearly twice as fast in developed economies (Microsoft).",
+    regionalInsights: "The US dominates AI private investment at $285.9B in 2025, more than 23x China's $12.4B (Stanford AI Index 2026). In population-level usage, the UAE leads at 70.1% followed by Singapore at 63.4%, while the US ranks #21 at 31.3% (Microsoft Q1 2026).",
+    applications: "Top enterprise deployments are moving from pilots toward scaled workflows. Deloitte finds only 25% of organizations have moved 40% or more of AI experiments into production, while Microsoft reports a widening Global North/South usage gap: 27.5% vs. 15.4% in Q1 2026.",
     sourceIds: ["deloitte-state-of-ai-2026", "mckinsey-state-of-ai-2025", "stanford-ai-index-2025", "microsoft-ai-diffusion-2025"],
   },
   {
@@ -290,16 +354,16 @@ export const researchArticles = [
     readTime: "9 min read",
     image: "https://images.unsplash.com/photo-1768323286301-6fd85d28f47b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBSSUyMHJvYm90aWNzJTIwaGVhbHRoY2FyZSUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzc1NDQyOTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
     tags: ["Healthcare", "Diagnostics", "GenAI"],
-    overview: "While 95% of healthcare executives expect generative AI to transform the industry (Bain & Company), implementation lags behind enthusiasm. Only 30% of completed proof-of-concept AI projects reach production, and 64% of healthcare workers report using some form of AI tool in their practice.",
+    overview: "While 95% of healthcare executives expect generative AI to transform the industry (Bain & Company), implementation lags behind enthusiasm. Only 30% of completed proof-of-concept AI projects reach production, and Worklytics benchmarks show healthcare daily AI usage at 28%.",
     keyFindings: [
-      "64% of healthcare workers use AI tools; 51% use generative AI specifically (Worklytics 2025)",
+      "Healthcare daily AI usage is 28%, with another 35% using AI weekly (Worklytics 2025)",
       "Only 30% of healthcare AI proof-of-concept projects reach full production (Bain 2026)",
       "AI diagnostic tools deployed in 60+ countries, matching specialist accuracy in imaging",
       "Drug discovery timelines reduced by up to 60% using machine learning models",
     ],
     regionalInsights: "Japan and South Korea lead in AI-assisted elderly care robotics, while the US dominates AI-driven drug discovery platforms. India has deployed AI diagnostic kiosks across rural districts. China's healthcare AI market is growing at 40%+ annually.",
     applications: "Applications range from AI-powered radiology screening achieving specialist-level accuracy, to predictive sepsis detection in ICU settings, to natural language processing streamlining clinical documentation and reducing physician burnout.",
-    sourceIds: ["bain-healthcare-ai-2026", "gptzero-industry-2025"],
+    sourceIds: ["bain-healthcare-ai-2026", "worklytics-ai-benchmarks-2025"],
   },
   {
     id: "3",
@@ -332,14 +396,14 @@ export const researchArticles = [
     tags: ["Finance", "FinTech", "Banking"],
     overview: "Financial services shows 71% overall AI tool usage and 58% generative AI adoption (Worklytics), making it one of the most AI-intensive industries. Customer service (56%) and IT operations (51%) are the top departments deploying AI in production.",
     keyFindings: [
-      "71% of financial services workers use AI tools; 58% use generative AI (Worklytics 2025)",
+      "45% of financial services workers use AI daily, with another 28% using it weekly (Worklytics 2025)",
       "Customer service (56%) and IT ops (51%) lead AI production deployments (Deloitte 2026)",
       "AI-powered credit scoring expands access to 1.4B previously unbanked people globally",
       "Robo-advisors manage over $4.6T in global assets under management",
     ],
     regionalInsights: "London and New York remain epicenters of financial AI. Singapore and Hong Kong dominate Asia-Pacific fintech innovation. Africa's mobile money revolution, led by M-Pesa's AI enhancements, is a global model for financial inclusion.",
     applications: "Real-time fraud detection systems process billions of transactions daily. China's Ant Group uses machine learning for micro-loans to 500M customers. Open-source AI models are democratizing financial analysis capabilities.",
-    sourceIds: ["deloitte-state-of-ai-2026", "gptzero-industry-2025"],
+    sourceIds: ["deloitte-state-of-ai-2026", "worklytics-ai-benchmarks-2025"],
   },
   {
     id: "5",

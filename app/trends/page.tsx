@@ -46,7 +46,7 @@ const jobsData = [
 export default function TrendsPage() {
   return (
     <div className="bg-[#020818] min-h-screen text-white pt-16">
-      <div className="bg-gradient-to-b from-[#040d1f] to-[#020818] border-b border-white/5 py-16">
+      <div className="bg-linear-to-b from-[#040d1f] to-[#020818] border-b border-white/5 py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <div
@@ -145,7 +145,7 @@ export default function TrendsPage() {
               </h3>
             </div>
             <p className="text-slate-400 mb-6" style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.8rem" }}>
-              Total AI investment in billions USD, with 2025\u20132026 projections
+              Corporate AI investment actuals with IDC AI IT spending forecast context
             </p>
             <ResponsiveContainer width="100%" height={280}>
               <AreaChart data={investmentData} margin={{ top: 5, right: 10, bottom: 5, left: -15 }}>
@@ -188,7 +188,7 @@ export default function TrendsPage() {
               </h3>
             </div>
             <p className="text-slate-400 mb-6" style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.8rem" }}>
-              AI adoption rate (%) per major world region, 2018\u20132024
+              AI adoption rate (%) per major world region, 2018\u20132025
             </p>
             <ResponsiveContainer width="100%" height={280}>
               <LineChart data={growthTrendData} margin={{ top: 5, right: 10, bottom: 5, left: -20 }}>
@@ -388,8 +388,8 @@ export default function TrendsPage() {
             <div className="mt-6 p-4 rounded-xl bg-white/5 border border-white/5">
               <p className="text-slate-400" style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.8rem", lineHeight: "1.6" }}>
                 The WEF projects a net gain of 78M jobs by 2030: 170M created (14% of today&apos;s
-                employment) minus 92M displaced (8%). LinkedIn data shows AI has already created
-                1.3M new roles, including 600K+ data centre jobs.
+                employment) minus 92M displaced (8%). WEF&apos;s June 2026 work also emphasizes
+                new human roles around AI work architecture, stewardship, judgment, and upskilling.
               </p>
             </div>
           </motion.div>
@@ -404,8 +404,8 @@ export default function TrendsPage() {
           {[
             { label: "Global Patent Filings", value: "3.7M", sub: "total patent apps in 2024, +4.9% YoY (WIPO)", color: "#00e5ff" },
             { label: "China AI Patents", value: "25,177", sub: "70%+ of global AI patents (WIPO)", color: "#7b2fff" },
-            { label: "US AI Investment", value: "$109B", sub: "private AI investment in 2024 (Stanford)", color: "#ff006e" },
-            { label: "GenAI Investment", value: "$33.9B", sub: "up 18.7% YoY, 8.5x 2022 level (Stanford)", color: "#06d6a0" },
+            { label: "US AI Investment", value: "$286B", sub: "private AI investment in 2025 (Stanford)", color: "#ff006e" },
+            { label: "Global AI Investment", value: "$582B", sub: "corporate AI investment in 2025, +129.9% YoY", color: "#06d6a0" },
           ].map((stat) => (
             <div
               key={stat.label}

@@ -28,7 +28,7 @@ const impactSectors = [
       { label: "Countries Deployed", value: "60+" },
     ],
     description:
-      "95% of healthcare executives expect generative AI to transform the industry (Bain 2026), yet only 30% of proof-of-concept projects reach production. 64% of healthcare workers use AI tools (Worklytics).",
+      "95% of healthcare executives expect generative AI to transform the industry (Bain 2026), yet only 30% of proof-of-concept projects reach production. Worklytics benchmarks show healthcare daily AI usage at 28%.",
     positives: [
       "Early cancer detection saves millions of lives",
       "Drug discovery timelines cut by 60%",
@@ -68,7 +68,7 @@ const impactSectors = [
       { label: "Unbanked Served", value: "1.4B" },
     ],
     description:
-      "Financial services shows 71% overall AI tool usage and 58% generative AI adoption (Worklytics). Customer service (56%) and IT operations (51%) lead AI production deployments (Deloitte 2026).",
+      "Financial services is one of the strongest workplace AI adopters: Worklytics benchmarks show 45% daily AI usage and another 28% weekly usage. Customer service and IT operations remain leading enterprise deployment areas (Deloitte 2026).",
     positives: [
       "Real-time fraud detection at unprecedented scale",
       "Financial inclusion for unbanked populations",
@@ -88,7 +88,7 @@ const impactSectors = [
       { label: "Countries Active", value: "120+" },
     ],
     description:
-      "57% of institutions name AI a strategic priority in 2025, up from 49% (GPTZero). Teacher (66%) and student (67%) adoption rates nearly match. 52% of education workers use AI tools overall (Worklytics).",
+      "57% of institutions name AI a strategic priority in 2025, up from 49% (GPTZero). Worklytics benchmarks show education AI adoption at 30% overall, with leaders focused on grading, content creation, and research workflows.",
     positives: [
       "Personalized learning paths for every student",
       "AI tutors available 24/7 in 100+ languages",
@@ -151,7 +151,7 @@ const ethicsPoints = [
 export default function ImpactsPage() {
   return (
     <div className="bg-[#020818] min-h-screen text-white pt-16">
-      <div className="bg-gradient-to-b from-[#040d1f] to-[#020818] border-b border-white/5 py-16">
+      <div className="bg-linear-to-b from-[#040d1f] to-[#020818] border-b border-white/5 py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <div
@@ -253,7 +253,7 @@ export default function ImpactsPage() {
                     <ul className="space-y-1.5">
                       {sector.positives.map((p) => (
                         <li key={p} className="flex items-start gap-2">
-                          <CheckCircle className="w-3.5 h-3.5 text-green-400 mt-0.5 flex-shrink-0" />
+                          <CheckCircle className="w-3.5 h-3.5 text-green-400 mt-0.5 shrink-0" />
                           <span className="text-slate-300" style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.8rem" }}>
                             {p}
                           </span>
@@ -271,7 +271,7 @@ export default function ImpactsPage() {
                     <ul className="space-y-1.5">
                       {sector.challenges.map((c) => (
                         <li key={c} className="flex items-start gap-2">
-                          <AlertTriangle className="w-3.5 h-3.5 text-orange-400 mt-0.5 flex-shrink-0" />
+                          <AlertTriangle className="w-3.5 h-3.5 text-orange-400 mt-0.5 shrink-0" />
                           <span className="text-slate-300" style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.8rem" }}>
                             {c}
                           </span>
@@ -342,7 +342,7 @@ export default function ImpactsPage() {
           </div>
         </motion.div>
 
-        <SourcesCitation sourceIds={["eu-ai-act", "oecd-ai-policy", "bain-healthcare-ai-2026", "gptzero-industry-2025", "deloitte-state-of-ai-2026", "wef-future-of-jobs-2025"]} />
+        <SourcesCitation sourceIds={["eu-ai-act", "oecd-ai-policy", "bain-healthcare-ai-2026", "gptzero-industry-2025", "worklytics-ai-benchmarks-2025", "deloitte-state-of-ai-2026", "wef-future-of-jobs-2025"]} />
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -352,7 +352,7 @@ export default function ImpactsPage() {
         >
           <Link
             href="/research"
-            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-purple-600 text-white hover:opacity-90 transition-opacity shadow-lg"
+            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-linear-to-r from-cyan-500 to-purple-600 text-white hover:opacity-90 transition-opacity shadow-lg"
             style={{ fontFamily: "'Space Grotesk', sans-serif" }}
           >
             Read Impact Research Papers

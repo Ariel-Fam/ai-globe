@@ -11,6 +11,7 @@ const navLinks = [
   { label: "Home", path: "/" },
   { label: "Regions", path: "/regions" },
   { label: "Trends", path: "/trends" },
+  { label: "Models", path: "/models" },
   { label: "Adoption", path: "/adoption" },
   { label: "Impacts", path: "/impacts" },
 ];
@@ -61,7 +62,7 @@ export function Navigation() {
               </div>
             </Link>
 
-            <div className="hidden md:flex flex-1 items-center justify-center px-4 lg:px-6 min-w-0">
+            <div className="hidden lg:flex flex-1 items-center justify-center px-4 lg:px-6 min-w-0">
               {navLinks.map((link) => {
                 const isActive = pathname === link.path;
                 return (
@@ -91,7 +92,7 @@ export function Navigation() {
             <div className="flex items-center gap-2 lg:gap-3 shrink-0">
               <Link
                 href="/research"
-                className="hidden lg:flex items-center gap-2 px-3 xl:px-4 py-2 rounded-lg bg-linear-to-r from-cyan-500/20 to-purple-500/20 border border-cyan-500/30 text-cyan-400 text-sm whitespace-nowrap hover:border-cyan-400/50 hover:text-cyan-300 transition-all duration-200"
+                className="hidden xl:flex items-center gap-2 px-3 xl:px-4 py-2 rounded-lg bg-linear-to-r from-cyan-500/20 to-purple-500/20 border border-cyan-500/30 text-cyan-400 text-sm whitespace-nowrap hover:border-cyan-400/50 hover:text-cyan-300 transition-all duration-200"
                 style={{ fontFamily: "'Space Grotesk', sans-serif" }}
               >
                 <Globe className="w-3.5 h-3.5" />
@@ -99,7 +100,7 @@ export function Navigation() {
               </Link>
               <button
                 onClick={() => setMobileOpen(!mobileOpen)}
-                className="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition-all"
+                className="lg:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition-all"
               >
                 {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
               </button>
@@ -115,7 +116,7 @@ export function Navigation() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.2 }}
-            className="fixed top-16 left-0 right-0 z-40 bg-[#020818]/95 backdrop-blur-xl border-b border-cyan-500/10 md:hidden"
+            className="fixed top-16 left-0 right-0 z-40 bg-[#020818]/95 backdrop-blur-xl border-b border-cyan-500/10 lg:hidden"
           >
             <div className="px-4 py-4 flex flex-col gap-1">
               {navLinks.map((link) => {

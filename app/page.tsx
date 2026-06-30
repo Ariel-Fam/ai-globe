@@ -42,7 +42,7 @@ export default function Home() {
             backgroundImage: `url("/background.png")`,
           }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#020818]/60 via-[#020818]/40 to-[#020818]" />
+        <div className="absolute inset-0 bg-linear-to-b from-[#020818]/60 via-[#020818]/40 to-[#020818]" />
 
         <div
           className="absolute inset-0 opacity-10"
@@ -73,7 +73,7 @@ export default function Home() {
           >
             Ai in Our World:
             <br />
-            <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent">
               A Global Snapshot
             </span>
           </motion.h1>
@@ -86,10 +86,10 @@ export default function Home() {
             style={{ fontFamily: "'Inter', sans-serif", fontSize: "1.15rem", lineHeight: "1.7" }}
           >
             Roughly{" "}
-            <span className="text-cyan-400 font-semibold">1 in 6 people worldwide</span> now
-            use generative AI tools, while{" "}
-            <span className="text-cyan-400 font-semibold">72% of enterprises</span> have AI in
-            production. Explore how artificial intelligence is reshaping economies,
+            <span className="text-cyan-400 font-semibold">17.8% of the global working-age population</span> now
+            uses generative AI tools, while{" "}
+            <span className="text-cyan-400 font-semibold">88% of organizations</span> report AI use
+            in at least one business function. Explore how artificial intelligence is reshaping economies,
             industries, and lives across every region of the planet.
           </motion.p>
 
@@ -101,7 +101,7 @@ export default function Home() {
           >
             <Link
               href="/regions"
-              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-white hover:from-cyan-400 hover:to-blue-500 transition-all duration-200 shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40"
+              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-linear-to-r from-cyan-500 to-blue-600 text-white hover:from-cyan-400 hover:to-blue-500 transition-all duration-200 shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40"
               style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "0.95rem" }}
             >
               <Globe className="w-4 h-4" />
@@ -141,12 +141,12 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 divide-x divide-white/5">
             {[
-              { label: "Enterprise Adoption", value: "72%", sub: "orgs with AI in production (Deloitte 2026)" },
-              { label: "Global Investment", value: "$252B", sub: "corporate AI investment 2024 (Stanford)" },
-              { label: "YoY Growth", value: "35%", sub: "$301B projected for 2026 (IDC)" },
-              { label: "Countries Tracked", value: "69", sub: "nations with AI policies (OECD)" },
+              { label: "Org Adoption", value: "88%", sub: "using AI in at least one function (Stanford 2026)" },
+              { label: "Global Investment", value: "$582B", sub: "corporate AI investment 2025 (Stanford)" },
+              { label: "YoY Growth", value: "130%", sub: "corporate AI investment growth in 2025" },
+              { label: "AI Diffusion Leaders", value: "26", sub: "economies above 30% usage (Microsoft Q1 2026)" },
               { label: "Jobs Created", value: "170M", sub: "new roles by 2030 (WEF)" },
-              { label: "Market CAGR", value: "36%", sub: "compound annual growth rate (IDC)" },
+              { label: "Market CAGR", value: "31.9%", sub: "AI IT spending CAGR to 2029 (IDC)" },
             ].map((stat, i) => (
               <motion.div
                 key={stat.label}
@@ -306,7 +306,7 @@ export default function Home() {
                 <div className="flex flex-col gap-2 flex-1">
                   {industryData.map((item) => (
                     <div key={item.name} className="flex items-center gap-2">
-                      <div className="w-2.5 h-2.5 rounded-full flex-shrink-0" style={{ backgroundColor: item.color }} />
+                      <div className="w-2.5 h-2.5 rounded-full shrink-0" style={{ backgroundColor: item.color }} />
                       <span
                         className="text-slate-300 flex-1"
                         style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.8rem" }}
@@ -398,25 +398,25 @@ export default function Home() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
             <StatCard
-              value="$252B"
+              value="$582B"
               label="Global AI Investment"
-              description="Total corporate AI investment in 2024, up 26% YoY — Stanford AI Index 2025"
+              description="Total corporate AI investment in 2025, up 129.9% YoY — Stanford AI Index 2026"
               icon={<DollarSign className="w-5 h-5" />}
               accentColor="#00e5ff"
               delay={0}
             />
             <StatCard
-              value="16.7%"
+              value="17.8%"
               label="Population AI Usage"
-              description="Share of global population using generative AI tools — Microsoft AI Diffusion 2025"
+              description="Share of global working-age population using generative AI tools — Microsoft Q1 2026"
               icon={<Users className="w-5 h-5" />}
               accentColor="#7b2fff"
               delay={0.1}
             />
             <StatCard
-              value="35.2%"
-              label="YoY Spending Growth"
-              description="AI spending growth to $301B in 2026, projected $632B by 2028 — IDC"
+              value="31.9%"
+              label="AI Spending CAGR"
+              description="AI IT spending annual growth forecast through 2029, reaching $1.3T — IDC"
               icon={<TrendingUp className="w-5 h-5" />}
               accentColor="#ff006e"
               delay={0.2}
@@ -483,7 +483,7 @@ export default function Home() {
                       alt={article.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#050e24] via-transparent to-transparent" />
+                    <div className="absolute inset-0 bg-linear-to-t from-[#050e24] via-transparent to-transparent" />
                     <div className="absolute top-3 left-3">
                       <span
                         className="px-2 py-1 rounded-md bg-cyan-500/20 border border-cyan-500/30 text-cyan-400"
@@ -553,7 +553,7 @@ export default function Home() {
       </section>
 
       {/* CTA Banner */}
-      <section className="py-16 bg-gradient-to-r from-[#040d1f] via-[#0a1628] to-[#040d1f] border-y border-white/5">
+      <section className="py-16 bg-linear-to-r from-[#040d1f] via-[#0a1628] to-[#040d1f] border-y border-white/5">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -571,12 +571,12 @@ export default function Home() {
               style={{ fontFamily: "'Inter', sans-serif", fontSize: "1rem" }}
             >
               Data drawn from Stanford HAI, McKinsey, Deloitte, World Economic Forum, WIPO,
-              and Microsoft AI Economy Institute research spanning 69+ countries.
+              IDC, and Microsoft AI Economy Institute research spanning global AI diffusion and investment.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/trends"
-                className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-purple-600 text-white hover:opacity-90 transition-opacity shadow-lg shadow-purple-500/20"
+                className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl bg-linear-to-r from-cyan-500 to-purple-600 text-white hover:opacity-90 transition-opacity shadow-lg shadow-purple-500/20"
                 style={{ fontFamily: "'Space Grotesk', sans-serif" }}
               >
                 <TrendingUp className="w-4 h-4" />

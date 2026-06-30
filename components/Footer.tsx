@@ -9,7 +9,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-400 to-purple-600 flex items-center justify-center">
+              <div className="w-8 h-8 rounded-lg bg-linear-to-br from-cyan-400 to-purple-600 flex items-center justify-center">
                 <Cpu className="w-4 h-4 text-white" />
               </div>
               <span
@@ -26,7 +26,7 @@ export function Footer() {
               All data on this platform is statically sourced — not pulled from a live API.
               Figures are drawn from published 2025–2026 reports by Stanford HAI, McKinsey,
               Deloitte, World Economic Forum, WIPO, OECD, and Microsoft AI Economy Institute.
-              Data was last compiled in April 2026.
+              Data was last refreshed in June 2026.
             </p>
             <div className="flex items-center gap-3">
               <Image src="/softwareLogo.png" alt="AIGlobe" width={100} height={100} />
@@ -45,6 +45,7 @@ export function Footer() {
                 { label: "Home", path: "/" },
                 { label: "Global Regions", path: "/regions" },
                 { label: "AI Trends", path: "/trends" },
+                { label: "AI Models", path: "/models" },
                 { label: "Economic Impacts", path: "/impacts" },
                 { label: "Adoption Barriers", path: "/adoption" },
                 { label: "Research Hub", path: "/research" },
@@ -71,11 +72,11 @@ export function Footer() {
             </h4>
             <ul className="space-y-2">
               {[
-                { label: "Stanford AI Index 2025", url: "https://hai.stanford.edu/ai-index/2025-ai-index-report" },
+                { label: "Stanford AI Index 2026", url: "https://hai.stanford.edu/ai-index/2026-ai-index-report" },
                 { label: "McKinsey State of AI", url: "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" },
-                { label: "Deloitte AI Enterprise 2026", url: "https://www.deloitte.com/global/en/issues/generative-ai/state-of-ai-in-enterprise.html" },
+                { label: "Deloitte AI Enterprise 2026", url: "https://www.deloitte.com/us/en/what-we-do/capabilities/applied-artificial-intelligence/content/state-of-ai-in-the-enterprise.html" },
                 { label: "WEF Future of Jobs 2025", url: "https://www.weforum.org/publications/the-future-of-jobs-report-2025/" },
-                { label: "Microsoft AI Diffusion", url: "https://www.microsoft.com/en-us/corporate-responsibility/topics/AI-Economy-Institute/reports/Global-AI-Adoption-2025/" },
+                { label: "Microsoft AI Diffusion Q1 2026", url: "https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026/" },
               ].map(
                 (item) => (
                   <li key={item.label}>
@@ -104,7 +105,7 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-2 text-slate-500 text-xs" style={{ fontFamily: "'Inter', sans-serif" }}>
             <Globe className="w-3 h-3" />
-            <span>Data sources last accessed: April 2026</span>
+            <span>Data sources last accessed: June 2026</span>
           </div>
         </div>
       </div>
